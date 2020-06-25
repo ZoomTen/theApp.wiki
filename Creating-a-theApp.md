@@ -53,7 +53,7 @@ private:
 #endif
 ```
 
-`mypage.cpp`
+`mypage/mypage.cpp`
 ```cpp
 #include "mypage.h"
 #include "ui_mypage.h"
@@ -71,7 +71,7 @@ MyPage::~MyPage()
 }
 ```
 
-`mypage.ui` you're gonna want to open this in Qt Designer
+`mypage/mypage.ui` you're gonna want to open this in Qt Designer
 ```xml
 <ui version="4.0">
  <author/>
