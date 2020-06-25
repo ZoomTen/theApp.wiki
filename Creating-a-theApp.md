@@ -129,4 +129,5 @@ FORMS += \
 * Save and then build.
 
 You should see this when you run the app, but not after resizing the gargantuan screen that Qt Designer gives you by default:
+
 ![](https://user-images.githubusercontent.com/13794376/85712715-cb84e500-b712-11ea-9c2a-31c0cfcf1943.png)
